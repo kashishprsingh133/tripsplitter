@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RED – Trip Splitter | Travel together. Settle smarter.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Header -->
+    <header class="mobile-topbar">
+      <button id="mobileMenuBtn" class="icon-btn" aria-label="Open navigation">☰</button>
+      <div class="brand-inline">
+        <span class="brand-badge">R</span>
+        <span class="brand-name-inline">RED – TRIP SPLITTER</span>
+      </div>
+      <button id="mobileCreateBtn" class="btn btn-primary btn-sm">+ New Trip</button>
+    </header>
+
+    <!-- Sidebar Backdrop for Mobile -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+    <!-- Dark Navy Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo-row">
+          <div class="brand-mark">RED</div>
+          <div>
+            <h1 class="brand-title">TRIP SPLITTER</h1>
+            <p class="brand-tagline">Travel together. Settle smarter.</p>
+          </div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-label">MENU</div>
+        <button class="nav-item active" data-route="dashboard" id="navDashboardBtn">
+          <span class="nav-icon">◫</span>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-route="create" id="navCreateBtn">
+          <span class="nav-icon">＋</span>
+          <span>Create New Trip</span>
+        </button>
+
+        <div class="nav-section-label nav-section-trips">YOUR TRIPS</div>
+        <div id="sidebarTripsList" class="sidebar-trips-list">
+          <!-- Populated dynamically -->
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="api-status-pill" id="apiStatusPill">
+          <span class="status-dot"></span>
+          <span id="apiStatusText">Connecting to API...</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Toast Notification Container -->
+      <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+      <!-- SCREEN 1: MAIN DASHBOARD -->
+      <section id="viewDashboard" class="view-section">
+        <div class="page-header">
+          <div>
+            <h2 class="page-title">Trip Dashboard</h2>
+            <p class="page-subtitle">Manage group travel expenses and settle balances with minimum transfers.</p>
+          </div>
+          <button id="dashCreateTripBtn" class="btn btn-primary">+ Create New Trip</button>
+        </div>
+
+        <div class="kpi-grid kpi-grid-3">
+          <div class="kpi-card">
+            <div class="kpi-label">Total Trips</div>
+            <div class="kpi-value" id="kpiTotalTrips">0</div>
+            <div class="kpi-meta">All recorded group trips</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Total Expenses</div>
+            <div class="kpi-value text-accent" id="kpiTotalExpenses">₹0.00</div>
+            <div class="kpi-meta">Across all trips</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Active Trips</div>
+            <div class="kpi-value text-green" id="kpiActiveTrips">0</div>
+            <div class="kpi-meta">Currently open for expenses &amp; settlement</div>
+          </div>
+        </div>
+
+        <div class="section-header-row">
+          <h3 class="section-title">Recent Trips</h3>
+          <span class="muted-text" id="tripsCountLabel">0 trips</span>
+        </div>
+
+        <div id="tripsGrid" class="trips-grid">
+          <!-- Trip cards rendered here -->
+        </div>
+      </section>
+
+      <!-- SCREEN 2: CREATE TRIP -->
+      <section id="viewCreateTrip" class="view-section hidden">
+        <div class="page-header">
+          <div>
+            <button id="backFromCreateBtn" class="btn-link">← Back to Dashboard</button>
+            <h2 class="page-title">Create New Trip</h2>
+            <p class="page-subtitle">Set up your travel group, dates, and initial members.</p>
+          </div>
+        </div>
+
+        <div class="card form-card">
+          <form id="createTripForm" novalidate>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="tripNameInput">Trip Name <span class="req">*</span></label>
+                <input type="text" id="tripNameInput" placeholder="e.g., Udaipur Royal Weekend" required />
+              </div>
+              <div class="form-group">
+                <label for="tripDestinationInput">Destination <span class="req">*</span></label>
+                <input type="text" id="tripDestinationInput" placeholder="e.g., Udaipur, Rajasthan" required />
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="tripStartDateInput">Start Date <span class="req">*</span></label>
+                <input type="date" id="tripStartDateInput" required />
+              </div>
+              <div class="form-group">
+                <label for="tripEndDateInput">End Date <span class="req">*</span></label>
+                <input type="date" id="tripEndDateInput" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="memberNameInput">Group Members</label>
+              <div class="member-adder-row">
+                <input
+                  type="text"
+                  id="memberNameInput"
+                  placeholder="Enter member name(s), e.g. Aarav or Aarav, Riya, Kabir, Meera"
+                />
+                <button type="button" id="addMemberChipBtn" class="btn btn-secondary">Add Member</button>
+              </div>
+              <p class="field-hint">Tip: You can add names one by one or paste comma-separated names and click "Add Member".</p>
+              <div id="memberChipsContainer" class="chips-container">
+                <!-- Member chips rendered here -->
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" id="cancelCreateTripBtn" class="btn btn-ghost">Cancel</button>
+              <button type="submit" id="submitCreateTripBtn" class="btn btn-primary">Create Trip</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- SCREENS 3–7: INDIVIDUAL TRIP VIEW -->
+      <section id="viewTripDetail" class="view-section hidden">
+        <div class="trip-hero card">
+          <div class="trip-hero-top">
+            <div>
+              <button id="backToDashBtn" class="btn-link">← All Trips</button>
+              <div class="trip-title-row">
+                <h2 class="page-title" id="tripDetailName">Trip Name</h2>
+                <span class="status-badge" id="tripDetailStatus">Active</span>
+              </div>
+              <p class="trip-meta-line">
+                <span id="tripDetailDestination">Destination</span>
+                <span class="dot-sep">•</span>
+                <span id="tripDetailDates">Dates</span>
+                <span class="dot-sep">•</span>
+                <span id="tripDetailMemberCount">0 members</span>
+              </p>
+            </div>
+            <div class="trip-hero-actions">
+              <button id="quickAddExpenseBtn" class="btn btn-primary">+ Quick Add Expense</button>
+            </div>
+          </div>
+
+          <!-- 5 Navigation Tabs -->
+          <div class="trip-tabs" role="tablist">
+            <button class="tab-btn active" data-tab="overview">Overview</button>
+            <button class="tab-btn" data-tab="expenses">Expenses</button>
+            <button class="tab-btn" data-tab="balances">Balances</button>
+            <button class="tab-btn" data-tab="settlements">Settle Up</button>
+            <button class="tab-btn" data-tab="insights">Insights</button>
+          </div>
+        </div>
+
+        <!-- TAB 1: OVERVIEW -->
+        <div id="tabOverview" class="tab-panel">
+          <div class="kpi-grid kpi-grid-4">
+            <div class="kpi-card">
+              <div class="kpi-label">Total Expenses</div>
+              <div class="kpi-value text-accent" id="ovTotalExpenses">₹0.00</div>
+              <div class="kpi-meta" id="ovExpenseCount">0 transactions</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Total Members</div>
+              <div class="kpi-value" id="ovTotalMembers">0</div>
+              <div class="kpi-meta">Participants in this trip</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Pending Transfers</div>
+              <div class="kpi-value" id="ovPendingCount">0</div>
+              <div class="kpi-meta">Minimum payments to settle</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Per-Person Avg</div>
+              <div class="kpi-value" id="ovAvgShare">₹0.00</div>
+              <div class="kpi-meta">Average trip spend</div>
+            </div>
+          </div>
+
+          <div class="overview-grid">
+            <div class="card">
+              <div class="card-header-row">
+                <h3 class="card-title">Trip Members</h3>
+              </div>
+              <form id="inlineAddMemberForm" class="inline-member-form">
+                <input type="text" id="inlineMemberInput" placeholder="Add new member name..." required />
+                <button type="submit" id="inlineAddMemberBtn" class="btn btn-secondary btn-sm">Add</button>
+              </form>
+              <div id="overviewMembersList" class="members-pill-list"></div>
+
+              <div class="divider"></div>
+              <div class="card-header-row">
+                <h3 class="card-title">Member Balances</h3>
+                <button class="btn-link" id="ovViewBalancesBtn">Full Breakdown →</button>
+              </div>
+              <div id="overviewBalancesList" class="compact-list"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header-row">
+                <h3 class="card-title">Recent Activities</h3>
+                <button class="btn-link" id="ovViewExpensesBtn">All Expenses →</button>
+              </div>
+              <div id="overviewActivitiesList" class="activity-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: EXPENSES -->
+        <div id="tabExpenses" class="tab-panel hidden">
+          <div class="expenses-layout">
+            <div class="card expense-form-card">
+              <h3 class="card-title">Add New Expense</h3>
+              <p class="card-subtitle">Only selected participants are charged for each expense.</p>
+              <form id="addExpenseForm" novalidate>
+                <div class="form-group">
+                  <label for="expDescInput">Description <span class="req">*</span></label>
+                  <input type="text" id="expDescInput" placeholder="e.g., Hotel, Fuel, Dinner" required />
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="expAmountInput">Amount (INR ₹) <span class="req">*</span></label>
+                    <input type="number" id="expAmountInput" placeholder="0.00" min="0.01" step="0.01" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="expCategorySelect">Category <span class="req">*</span></label>
+                    <select id="expCategorySelect" required>
+                      <option value="Accommodation">Accommodation</option>
+                      <option value="Food">Food</option>
+                      <option value="Transport">Transport</option>
+                      <option value="Activities">Activities</option>
+                      <option value="Shopping">Shopping</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="expPaidBySelect">Paid By <span class="req">*</span></label>
+                    <select id="expPaidBySelect" required></select>
+                  </div>
+                  <div class="form-group">
+                    <label for="expSplitTypeSelect">Split Type <span class="req">*</span></label>
+                    <select id="expSplitTypeSelect" required>
+                      <option value="equal_all">Equal among all members</option>
+                      <option value="equal_selected">Equal among selected members</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <div class="participants-header">
+                    <label>Participants <span class="req">*</span></label>
+                    <div id="participantQuickBtns" class="hidden">
+                      <button type="button" id="selectAllParticipantsBtn" class="btn-link">Select All</button>
+                      <span class="dot-sep">•</span>
+                      <button type="button" id="clearParticipantsBtn" class="btn-link">Clear</button>
+                    </div>
+                  </div>
+                  <div id="expParticipantsList" class="participants-checklist"></div>
+                  <div class="split-preview" id="splitPreviewText">Split preview will appear here.</div>
+                </div>
+
+                <button type="submit" id="saveExpenseBtn" class="btn btn-primary btn-block">Save Expense</button>
+              </form>
+            </div>
+
+            <div class="card">
+              <div class="card-header-row wrap-row">
+                <div>
+                  <h3 class="card-title">Transaction History</h3>
+                  <p class="card-subtitle" id="expenseHistorySummary">0 expenses • ₹0.00 total</p>
+                </div>
+                <div class="filter-row">
+                  <select id="filterCategorySelect" aria-label="Filter by category">
+                    <option value="ALL">All Categories</option>
+                    <option value="Accommodation">Accommodation</option>
+                    <option value="Food">Food</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Activities">Activities</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+              <div id="expenseHistoryList" class="expense-history-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: BALANCES -->
+        <div id="tabBalances" class="tab-panel hidden">
+          <div class="card">
+            <div class="card-header-row wrap-row">
+              <div>
+                <h3 class="card-title">Member Net Balances</h3>
+                <p class="card-subtitle">Net Balance = Total Amount Paid − Total Personal Share (adjusted for completed settlements)</p>
+              </div>
+              <div class="balance-sum-pill" id="balanceSumCheckPill">
+                Sum of Balances: ₹0.00
+              </div>
+            </div>
+
+            <div class="balance-legend">
+              <span class="legend-item"><span class="dot dot-green"></span> Positive: Receives money</span>
+              <span class="legend-item"><span class="dot dot-red"></span> Negative: Owes money</span>
+              <span class="legend-item"><span class="dot dot-neutral"></span> Zero: Settled</span>
+            </div>
+
+            <div id="balancesDetailedList" class="balances-detailed-list"></div>
+          </div>
+        </div>
+
+        <!-- TAB 4: SETTLE UP -->
+        <div id="tabSettlements" class="tab-panel hidden">
+          <div class="settlement-banner card">
+            <div>
+              <div class="algo-badge">EXACT MINIMUM-TRANSFER ALGORITHM</div>
+              <h3 class="card-title">Optimized Settlement Plan</h3>
+              <p class="card-subtitle">
+                Computed using exact backtracking with memoization to guarantee the minimum number of payment transactions.
+                Marking a payment as paid updates settlement records without altering historical expenses.
+              </p>
+            </div>
+            <div class="settlement-counter-box">
+              <span class="counter-num" id="pendingSettlementCount">0</span>
+              <span class="counter-label">Pending Payments</span>
+            </div>
+          </div>
+
+          <div class="settlements-grid">
+            <div class="card">
+              <h3 class="card-title">Recommended Payments</h3>
+              <div id="pendingSettlementsList" class="settlements-list"></div>
+            </div>
+
+            <div class="card">
+              <h3 class="card-title">Completed Settlement Records</h3>
+              <p class="card-subtitle">Payments marked as completed</p>
+              <div id="completedSettlementsList" class="settlements-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 5: INSIGHTS -->
+        <div id="tabInsights" class="tab-panel hidden">
+          <div class="kpi-grid kpi-grid-4">
+            <div class="kpi-card">
+              <div class="kpi-label">Total Trip Expenditure</div>
+              <div class="kpi-value text-accent" id="insTotalExp">₹0.00</div>
+              <div class="kpi-meta" id="insExpCount">0 expenses recorded</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Highest Individual Expense</div>
+              <div class="kpi-value" id="insHighestExpAmt">—</div>
+              <div class="kpi-meta" id="insHighestExpMeta">No expenses yet</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Highest Spending Member</div>
+              <div class="kpi-value" id="insTopSpenderName">—</div>
+              <div class="kpi-meta" id="insTopSpenderAmt">Paid total: ₹0.00</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Most Frequent Payer</div>
+              <div class="kpi-value" id="insFreqPayerName">—</div>
+              <div class="kpi-meta" id="insFreqPayerCount">0 payments</div>
+            </div>
+          </div>
+
+          <div class="charts-grid">
+            <div class="card chart-card">
+              <h3 class="card-title">Category-wise Expenditure</h3>
+              <p class="card-subtitle">Share of total spending by expense category</p>
+              <div class="chart-wrapper">
+                <canvas id="categoryDoughnutChart"></canvas>
+                <div id="categoryChartEmpty" class="empty-state hidden">Add expenses to view category breakdown.</div>
+              </div>
+            </div>
+
+            <div class="card chart-card">
+              <h3 class="card-title">Member-wise Spending</h3>
+              <p class="card-subtitle">Total Paid vs Personal Share per member (INR)</p>
+              <div class="chart-wrapper">
+                <canvas id="memberBarChart"></canvas>
+                <div id="memberChartEmpty" class="empty-state hidden">Add expenses to view member spending comparison.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

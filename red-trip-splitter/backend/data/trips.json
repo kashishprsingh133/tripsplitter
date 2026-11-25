@@ -1,0 +1,2623 @@
+{
+  "trips": [
+    {
+      "id": "trip_goa_2026",
+      "name": "Goa Monsoon Escape",
+      "destination": "North & South Goa",
+      "start_date": "2026-08-14",
+      "end_date": "2026-08-18",
+      "status": "Active",
+      "members": [
+        "Ananya",
+        "Rohan",
+        "Vikram",
+        "Neha",
+        "Siddharth"
+      ],
+      "expenses": [
+        {
+          "id": "exp_1_01",
+          "description": "Beachfront Villa Deposit",
+          "amount": 8350.0,
+          "paid_by": "Ananya",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-15",
+          "created_at": "2026-08-15T09:00:00+00:00"
+        },
+        {
+          "id": "exp_1_02",
+          "description": "Boutique Resort Stay - South Goa",
+          "amount": 8250.0,
+          "paid_by": "Rohan",
+          "category": "Accommodation",
+          "split_type": "equal_selected",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Neha"
+          ],
+          "date": "2026-08-15",
+          "created_at": "2026-08-15T18:00:00+00:00"
+        },
+        {
+          "id": "exp_1_03",
+          "description": "Beach Shack Seafood Dinner",
+          "amount": 2475.0,
+          "paid_by": "Vikram",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-17",
+          "created_at": "2026-08-17T22:00:00+00:00"
+        },
+        {
+          "id": "exp_1_04",
+          "description": "Panjim Cafe Breakfast",
+          "amount": 1200.0,
+          "paid_by": "Neha",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Rohan",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-16",
+          "created_at": "2026-08-16T12:00:00+00:00"
+        },
+        {
+          "id": "exp_1_05",
+          "description": "Sunset Tapas & Mocktails",
+          "amount": 1650.0,
+          "paid_by": "Siddharth",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-14",
+          "created_at": "2026-08-14T13:00:00+00:00"
+        },
+        {
+          "id": "exp_1_06",
+          "description": "Goan Fish Curry Lunch",
+          "amount": 1200.0,
+          "paid_by": "Siddharth",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-14",
+          "created_at": "2026-08-14T16:00:00+00:00"
+        },
+        {
+          "id": "exp_1_07",
+          "description": "Self-Drive SUV Rental",
+          "amount": 4325.0,
+          "paid_by": "Neha",
+          "category": "Transport",
+          "split_type": "equal_selected",
+          "participants": [
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-18",
+          "created_at": "2026-08-18T11:00:00+00:00"
+        },
+        {
+          "id": "exp_1_08",
+          "description": "Fuel Refill - Highway Pump",
+          "amount": 1425.0,
+          "paid_by": "Siddharth",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-15",
+          "created_at": "2026-08-15T19:00:00+00:00"
+        },
+        {
+          "id": "exp_1_09",
+          "description": "Scooter Rentals (2 Days)",
+          "amount": 1200.0,
+          "paid_by": "Rohan",
+          "category": "Transport",
+          "split_type": "equal_selected",
+          "participants": [
+            "Rohan",
+            "Vikram"
+          ],
+          "date": "2026-08-15",
+          "created_at": "2026-08-15T18:00:00+00:00"
+        },
+        {
+          "id": "exp_1_10",
+          "description": "Dudhsagar Jeep Safari",
+          "amount": 3300.0,
+          "paid_by": "Neha",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-15",
+          "created_at": "2026-08-15T11:00:00+00:00"
+        },
+        {
+          "id": "exp_1_11",
+          "description": "Kayaking at Palolem",
+          "amount": 2275.0,
+          "paid_by": "Rohan",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-17",
+          "created_at": "2026-08-17T09:00:00+00:00"
+        },
+        {
+          "id": "exp_1_12",
+          "description": "Spice Plantation Guided Tour",
+          "amount": 2125.0,
+          "paid_by": "Rohan",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Rohan",
+            "Vikram"
+          ],
+          "date": "2026-08-17",
+          "created_at": "2026-08-17T13:00:00+00:00"
+        },
+        {
+          "id": "exp_1_13",
+          "description": "Mapusa Market Souvenirs",
+          "amount": 1725.0,
+          "paid_by": "Rohan",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-17",
+          "created_at": "2026-08-17T11:00:00+00:00"
+        },
+        {
+          "id": "exp_1_14",
+          "description": "Beachwear & Sunscreen",
+          "amount": 1500.0,
+          "paid_by": "Siddharth",
+          "category": "Shopping",
+          "split_type": "equal_selected",
+          "participants": [
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-14",
+          "created_at": "2026-08-14T08:00:00+00:00"
+        },
+        {
+          "id": "exp_1_15",
+          "description": "Toll & Parking Charges",
+          "amount": 550.0,
+          "paid_by": "Siddharth",
+          "category": "Other",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-16",
+          "created_at": "2026-08-16T09:00:00+00:00"
+        },
+        {
+          "id": "exp_1_16",
+          "description": "Fuel Refill - Highway Pump (#2)",
+          "amount": 1825.0,
+          "paid_by": "Neha",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-18",
+          "created_at": "2026-08-18T18:00:00+00:00"
+        },
+        {
+          "id": "exp_1_17",
+          "description": "Fuel Refill - Highway Pump (#2)",
+          "amount": 2100.0,
+          "paid_by": "Vikram",
+          "category": "Transport",
+          "split_type": "equal_selected",
+          "participants": [
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-18",
+          "created_at": "2026-08-18T15:00:00+00:00"
+        },
+        {
+          "id": "exp_1_18",
+          "description": "Spice Plantation Guided Tour (#2)",
+          "amount": 1875.0,
+          "paid_by": "Vikram",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-14",
+          "created_at": "2026-08-14T17:00:00+00:00"
+        },
+        {
+          "id": "exp_1_19",
+          "description": "Toll & Parking Charges (#2)",
+          "amount": 700.0,
+          "paid_by": "Vikram",
+          "category": "Other",
+          "split_type": "equal_selected",
+          "participants": [
+            "Vikram",
+            "Neha"
+          ],
+          "date": "2026-08-16",
+          "created_at": "2026-08-16T19:00:00+00:00"
+        },
+        {
+          "id": "exp_1_20",
+          "description": "Panjim Cafe Breakfast (#2)",
+          "amount": 875.0,
+          "paid_by": "Ananya",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-14",
+          "created_at": "2026-08-14T10:00:00+00:00"
+        },
+        {
+          "id": "exp_1_21",
+          "description": "Panjim Cafe Breakfast (#2)",
+          "amount": 1000.0,
+          "paid_by": "Vikram",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-18",
+          "created_at": "2026-08-18T13:00:00+00:00"
+        },
+        {
+          "id": "exp_1_22",
+          "description": "Beachfront Villa Deposit (#2)",
+          "amount": 8725.0,
+          "paid_by": "Vikram",
+          "category": "Accommodation",
+          "split_type": "equal_selected",
+          "participants": [
+            "Rohan",
+            "Vikram",
+            "Neha"
+          ],
+          "date": "2026-08-17",
+          "created_at": "2026-08-17T21:00:00+00:00"
+        },
+        {
+          "id": "exp_1_23",
+          "description": "Goan Fish Curry Lunch (#2)",
+          "amount": 1500.0,
+          "paid_by": "Ananya",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-17",
+          "created_at": "2026-08-17T18:00:00+00:00"
+        },
+        {
+          "id": "exp_1_24",
+          "description": "Panjim Cafe Breakfast (#2)",
+          "amount": 1100.0,
+          "paid_by": "Siddharth",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-16",
+          "created_at": "2026-08-16T19:00:00+00:00"
+        },
+        {
+          "id": "exp_1_25",
+          "description": "Fuel Refill - Highway Pump (#2)",
+          "amount": 2125.0,
+          "paid_by": "Ananya",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-17",
+          "created_at": "2026-08-17T13:00:00+00:00"
+        },
+        {
+          "id": "exp_1_26",
+          "description": "Beachwear & Sunscreen (#2)",
+          "amount": 800.0,
+          "paid_by": "Neha",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Ananya",
+            "Rohan",
+            "Vikram",
+            "Neha",
+            "Siddharth"
+          ],
+          "date": "2026-08-14",
+          "created_at": "2026-08-14T19:00:00+00:00"
+        }
+      ],
+      "settlement_payments": [],
+      "created_at": "2026-08-11T00:00:00+00:00"
+    },
+    {
+      "id": "trip_ladakh_2026",
+      "name": "Leh-Ladakh Bike Expedition",
+      "destination": "Leh, Nubra & Pangong",
+      "start_date": "2026-06-10",
+      "end_date": "2026-06-17",
+      "status": "Active",
+      "members": [
+        "Arjun",
+        "Karan",
+        "Devika",
+        "Tanvi",
+        "Manav",
+        "Ishaan"
+      ],
+      "expenses": [
+        {
+          "id": "exp_2_01",
+          "description": "Leh Heritage Homestay",
+          "amount": 7750.0,
+          "paid_by": "Karan",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-17",
+          "created_at": "2026-06-17T09:00:00+00:00"
+        },
+        {
+          "id": "exp_2_02",
+          "description": "Nubra Valley Swiss Tents",
+          "amount": 7500.0,
+          "paid_by": "Devika",
+          "category": "Accommodation",
+          "split_type": "equal_selected",
+          "participants": [
+            "Arjun",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-10",
+          "created_at": "2026-06-10T19:00:00+00:00"
+        },
+        {
+          "id": "exp_2_03",
+          "description": "Pangong Lake Wooden Cottages",
+          "amount": 9550.0,
+          "paid_by": "Tanvi",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-10",
+          "created_at": "2026-06-10T13:00:00+00:00"
+        },
+        {
+          "id": "exp_2_04",
+          "description": "Thukpa & Momos Dinner",
+          "amount": 1350.0,
+          "paid_by": "Manav",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Tanvi",
+            "Manav"
+          ],
+          "date": "2026-06-12",
+          "created_at": "2026-06-12T19:00:00+00:00"
+        },
+        {
+          "id": "exp_2_05",
+          "description": "High-Altitude Cafe Coffee & Snacks",
+          "amount": 1350.0,
+          "paid_by": "Ishaan",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-16",
+          "created_at": "2026-06-16T22:00:00+00:00"
+        },
+        {
+          "id": "exp_2_06",
+          "description": "Tibetan Kitchen Group Lunch",
+          "amount": 2000.0,
+          "paid_by": "Arjun",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-16",
+          "created_at": "2026-06-16T21:00:00+00:00"
+        },
+        {
+          "id": "exp_2_07",
+          "description": "Himalayan Bike Rentals",
+          "amount": 8975.0,
+          "paid_by": "Arjun",
+          "category": "Transport",
+          "split_type": "equal_selected",
+          "participants": [
+            "Arjun",
+            "Devika",
+            "Tanvi",
+            "Ishaan"
+          ],
+          "date": "2026-06-15",
+          "created_at": "2026-06-15T20:00:00+00:00"
+        },
+        {
+          "id": "exp_2_08",
+          "description": "Backup Support Vehicle Fuel",
+          "amount": 3925.0,
+          "paid_by": "Manav",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-11",
+          "created_at": "2026-06-11T13:00:00+00:00"
+        },
+        {
+          "id": "exp_2_09",
+          "description": "Airport Pickup Tempo Traveller",
+          "amount": 2400.0,
+          "paid_by": "Arjun",
+          "category": "Transport",
+          "split_type": "equal_selected",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-12",
+          "created_at": "2026-06-12T08:00:00+00:00"
+        },
+        {
+          "id": "exp_2_10",
+          "description": "Inner Line Permit & Monastery Passes",
+          "amount": 1800.0,
+          "paid_by": "Tanvi",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-11",
+          "created_at": "2026-06-11T16:00:00+00:00"
+        },
+        {
+          "id": "exp_2_11",
+          "description": "Double-Humped Camel Ride",
+          "amount": 2275.0,
+          "paid_by": "Manav",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-16",
+          "created_at": "2026-06-16T10:00:00+00:00"
+        },
+        {
+          "id": "exp_2_12",
+          "description": "River Rafting at Sangam",
+          "amount": 5475.0,
+          "paid_by": "Tanvi",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Arjun",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-10",
+          "created_at": "2026-06-10T09:00:00+00:00"
+        },
+        {
+          "id": "exp_2_13",
+          "description": "Warm Riding Gloves & Thermals",
+          "amount": 3000.0,
+          "paid_by": "Karan",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-17",
+          "created_at": "2026-06-17T15:00:00+00:00"
+        },
+        {
+          "id": "exp_2_14",
+          "description": "Apricot Jam & Pashmina Gifts",
+          "amount": 2625.0,
+          "paid_by": "Arjun",
+          "category": "Shopping",
+          "split_type": "equal_selected",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi"
+          ],
+          "date": "2026-06-15",
+          "created_at": "2026-06-15T22:00:00+00:00"
+        },
+        {
+          "id": "exp_2_15",
+          "description": "Portable Oxygen Cans & First Aid",
+          "amount": 1225.0,
+          "paid_by": "Karan",
+          "category": "Other",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-15",
+          "created_at": "2026-06-15T11:00:00+00:00"
+        },
+        {
+          "id": "exp_2_16",
+          "description": "Airport Pickup Tempo Traveller (#2)",
+          "amount": 3100.0,
+          "paid_by": "Karan",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-12",
+          "created_at": "2026-06-12T18:00:00+00:00"
+        },
+        {
+          "id": "exp_2_17",
+          "description": "Tibetan Kitchen Group Lunch (#2)",
+          "amount": 2325.0,
+          "paid_by": "Manav",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-11",
+          "created_at": "2026-06-11T12:00:00+00:00"
+        },
+        {
+          "id": "exp_2_18",
+          "description": "Thukpa & Momos Dinner (#2)",
+          "amount": 2275.0,
+          "paid_by": "Ishaan",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-15",
+          "created_at": "2026-06-15T12:00:00+00:00"
+        },
+        {
+          "id": "exp_2_19",
+          "description": "Leh Heritage Homestay (#2)",
+          "amount": 5950.0,
+          "paid_by": "Ishaan",
+          "category": "Accommodation",
+          "split_type": "equal_selected",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Manav"
+          ],
+          "date": "2026-06-16",
+          "created_at": "2026-06-16T15:00:00+00:00"
+        },
+        {
+          "id": "exp_2_20",
+          "description": "Warm Riding Gloves & Thermals (#2)",
+          "amount": 2125.0,
+          "paid_by": "Arjun",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-16",
+          "created_at": "2026-06-16T10:00:00+00:00"
+        },
+        {
+          "id": "exp_2_21",
+          "description": "Thukpa & Momos Dinner (#2)",
+          "amount": 1475.0,
+          "paid_by": "Devika",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-14",
+          "created_at": "2026-06-14T19:00:00+00:00"
+        },
+        {
+          "id": "exp_2_22",
+          "description": "Inner Line Permit & Monastery Passes (#2)",
+          "amount": 2500.0,
+          "paid_by": "Tanvi",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Ishaan"
+          ],
+          "date": "2026-06-10",
+          "created_at": "2026-06-10T08:00:00+00:00"
+        },
+        {
+          "id": "exp_2_23",
+          "description": "Apricot Jam & Pashmina Gifts (#2)",
+          "amount": 3075.0,
+          "paid_by": "Arjun",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-12",
+          "created_at": "2026-06-12T12:00:00+00:00"
+        },
+        {
+          "id": "exp_2_24",
+          "description": "Inner Line Permit & Monastery Passes (#2)",
+          "amount": 2875.0,
+          "paid_by": "Karan",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi"
+          ],
+          "date": "2026-06-12",
+          "created_at": "2026-06-12T21:00:00+00:00"
+        },
+        {
+          "id": "exp_2_25",
+          "description": "Nubra Valley Swiss Tents (#2)",
+          "amount": 8450.0,
+          "paid_by": "Arjun",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-16",
+          "created_at": "2026-06-16T14:00:00+00:00"
+        },
+        {
+          "id": "exp_2_26",
+          "description": "Apricot Jam & Pashmina Gifts (#2)",
+          "amount": 1925.0,
+          "paid_by": "Ishaan",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-13",
+          "created_at": "2026-06-13T12:00:00+00:00"
+        },
+        {
+          "id": "exp_2_27",
+          "description": "Warm Riding Gloves & Thermals (#2)",
+          "amount": 2575.0,
+          "paid_by": "Karan",
+          "category": "Shopping",
+          "split_type": "equal_selected",
+          "participants": [
+            "Karan",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-10",
+          "created_at": "2026-06-10T13:00:00+00:00"
+        },
+        {
+          "id": "exp_2_28",
+          "description": "Airport Pickup Tempo Traveller (#2)",
+          "amount": 2875.0,
+          "paid_by": "Devika",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-14",
+          "created_at": "2026-06-14T13:00:00+00:00"
+        },
+        {
+          "id": "exp_2_29",
+          "description": "Airport Pickup Tempo Traveller (#2)",
+          "amount": 2950.0,
+          "paid_by": "Arjun",
+          "category": "Transport",
+          "split_type": "equal_selected",
+          "participants": [
+            "Arjun",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-16",
+          "created_at": "2026-06-16T22:00:00+00:00"
+        },
+        {
+          "id": "exp_2_30",
+          "description": "High-Altitude Cafe Coffee & Snacks (#2)",
+          "amount": 850.0,
+          "paid_by": "Arjun",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-12",
+          "created_at": "2026-06-12T11:00:00+00:00"
+        },
+        {
+          "id": "exp_2_31",
+          "description": "Nubra Valley Swiss Tents (#3)",
+          "amount": 7300.0,
+          "paid_by": "Ishaan",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Manav",
+            "Ishaan"
+          ],
+          "date": "2026-06-11",
+          "created_at": "2026-06-11T11:00:00+00:00"
+        },
+        {
+          "id": "exp_2_32",
+          "description": "Inner Line Permit & Monastery Passes (#3)",
+          "amount": 2900.0,
+          "paid_by": "Tanvi",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Arjun",
+            "Karan",
+            "Devika",
+            "Tanvi",
+            "Ishaan"
+          ],
+          "date": "2026-06-10",
+          "created_at": "2026-06-10T11:00:00+00:00"
+        }
+      ],
+      "settlement_payments": [],
+      "created_at": "2026-06-07T00:00:00+00:00"
+    },
+    {
+      "id": "trip_coorg_2026",
+      "name": "Coorg Coffee & Mist Retreat",
+      "destination": "Madikeri, Coorg",
+      "start_date": "2026-09-04",
+      "end_date": "2026-09-07",
+      "status": "Active",
+      "members": [
+        "Priya",
+        "Nikhil",
+        "Shreya",
+        "Aditya"
+      ],
+      "expenses": [
+        {
+          "id": "exp_3_01",
+          "description": "Coffee Estate Bungalow Stay",
+          "amount": 7100.0,
+          "paid_by": "Shreya",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-06",
+          "created_at": "2026-09-06T22:00:00+00:00"
+        },
+        {
+          "id": "exp_3_02",
+          "description": "Coorgi Pandi Curry & Rice Feast",
+          "amount": 2025.0,
+          "paid_by": "Aditya",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Priya",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-05",
+          "created_at": "2026-09-05T13:00:00+00:00"
+        },
+        {
+          "id": "exp_3_03",
+          "description": "Artisan Filter Coffee & Bakery",
+          "amount": 675.0,
+          "paid_by": "Priya",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-06",
+          "created_at": "2026-09-06T08:00:00+00:00"
+        },
+        {
+          "id": "exp_3_04",
+          "description": "Bonfire Barbecue Night",
+          "amount": 2475.0,
+          "paid_by": "Nikhil",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Priya",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-05",
+          "created_at": "2026-09-05T09:00:00+00:00"
+        },
+        {
+          "id": "exp_3_05",
+          "description": "Bengaluru to Coorg Innova Hire",
+          "amount": 5350.0,
+          "paid_by": "Nikhil",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-04",
+          "created_at": "2026-09-04T12:00:00+00:00"
+        },
+        {
+          "id": "exp_3_06",
+          "description": "Fuel & Expressway Toll",
+          "amount": 1550.0,
+          "paid_by": "Aditya",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-06",
+          "created_at": "2026-09-06T20:00:00+00:00"
+        },
+        {
+          "id": "exp_3_07",
+          "description": "Abbey Falls & Raja Seat Entry",
+          "amount": 825.0,
+          "paid_by": "Priya",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Aditya"
+          ],
+          "date": "2026-09-07",
+          "created_at": "2026-09-07T12:00:00+00:00"
+        },
+        {
+          "id": "exp_3_08",
+          "description": "Estate Coffee Tasting Walk",
+          "amount": 1925.0,
+          "paid_by": "Shreya",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-06",
+          "created_at": "2026-09-06T12:00:00+00:00"
+        },
+        {
+          "id": "exp_3_09",
+          "description": "Dubare Elephant Camp Visit",
+          "amount": 2050.0,
+          "paid_by": "Aditya",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya"
+          ],
+          "date": "2026-09-07",
+          "created_at": "2026-09-07T21:00:00+00:00"
+        },
+        {
+          "id": "exp_3_10",
+          "description": "Fresh Roasted Coorg Coffee Beans",
+          "amount": 2550.0,
+          "paid_by": "Aditya",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-05",
+          "created_at": "2026-09-05T22:00:00+00:00"
+        },
+        {
+          "id": "exp_3_11",
+          "description": "Homemade Spices & Honey",
+          "amount": 1800.0,
+          "paid_by": "Shreya",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-04",
+          "created_at": "2026-09-04T17:00:00+00:00"
+        },
+        {
+          "id": "exp_3_12",
+          "description": "Driver Allowance & Tips",
+          "amount": 1475.0,
+          "paid_by": "Shreya",
+          "category": "Other",
+          "split_type": "equal_selected",
+          "participants": [
+            "Nikhil",
+            "Shreya"
+          ],
+          "date": "2026-09-07",
+          "created_at": "2026-09-07T22:00:00+00:00"
+        },
+        {
+          "id": "exp_3_13",
+          "description": "Driver Allowance & Tips (#2)",
+          "amount": 1125.0,
+          "paid_by": "Priya",
+          "category": "Other",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-04",
+          "created_at": "2026-09-04T10:00:00+00:00"
+        },
+        {
+          "id": "exp_3_14",
+          "description": "Bonfire Barbecue Night (#2)",
+          "amount": 2250.0,
+          "paid_by": "Nikhil",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Nikhil",
+            "Shreya"
+          ],
+          "date": "2026-09-04",
+          "created_at": "2026-09-04T22:00:00+00:00"
+        },
+        {
+          "id": "exp_3_15",
+          "description": "Abbey Falls & Raja Seat Entry (#2)",
+          "amount": 400.0,
+          "paid_by": "Nikhil",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-06",
+          "created_at": "2026-09-06T17:00:00+00:00"
+        },
+        {
+          "id": "exp_3_16",
+          "description": "Abbey Falls & Raja Seat Entry (#2)",
+          "amount": 650.0,
+          "paid_by": "Nikhil",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-07",
+          "created_at": "2026-09-07T11:00:00+00:00"
+        },
+        {
+          "id": "exp_3_17",
+          "description": "Bonfire Barbecue Night (#2)",
+          "amount": 2600.0,
+          "paid_by": "Nikhil",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-04",
+          "created_at": "2026-09-04T18:00:00+00:00"
+        },
+        {
+          "id": "exp_3_18",
+          "description": "Bonfire Barbecue Night (#2)",
+          "amount": 2625.0,
+          "paid_by": "Aditya",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-05",
+          "created_at": "2026-09-05T18:00:00+00:00"
+        },
+        {
+          "id": "exp_3_19",
+          "description": "Fuel & Expressway Toll (#2)",
+          "amount": 1275.0,
+          "paid_by": "Nikhil",
+          "category": "Transport",
+          "split_type": "equal_selected",
+          "participants": [
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-07",
+          "created_at": "2026-09-07T08:00:00+00:00"
+        },
+        {
+          "id": "exp_3_20",
+          "description": "Fuel & Expressway Toll (#2)",
+          "amount": 1950.0,
+          "paid_by": "Nikhil",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-04",
+          "created_at": "2026-09-04T08:00:00+00:00"
+        },
+        {
+          "id": "exp_3_21",
+          "description": "Driver Allowance & Tips (#2)",
+          "amount": 925.0,
+          "paid_by": "Aditya",
+          "category": "Other",
+          "split_type": "equal_all",
+          "participants": [
+            "Priya",
+            "Nikhil",
+            "Shreya",
+            "Aditya"
+          ],
+          "date": "2026-09-07",
+          "created_at": "2026-09-07T16:00:00+00:00"
+        },
+        {
+          "id": "exp_3_22",
+          "description": "Fuel & Expressway Toll (#2)",
+          "amount": 1975.0,
+          "paid_by": "Priya",
+          "category": "Transport",
+          "split_type": "equal_selected",
+          "participants": [
+            "Priya",
+            "Nikhil"
+          ],
+          "date": "2026-09-05",
+          "created_at": "2026-09-05T20:00:00+00:00"
+        }
+      ],
+      "settlement_payments": [],
+      "created_at": "2026-09-01T00:00:00+00:00"
+    },
+    {
+      "id": "trip_jaipur_2026",
+      "name": "Jaipur Heritage & Forts Tour",
+      "destination": "Jaipur & Amer",
+      "start_date": "2026-10-02",
+      "end_date": "2026-10-05",
+      "status": "Active",
+      "members": [
+        "Kavya",
+        "Harsh",
+        "Zoya",
+        "Pranav",
+        "Mira"
+      ],
+      "expenses": [
+        {
+          "id": "exp_4_01",
+          "description": "Restored Haveli Boutique Hotel",
+          "amount": 9650.0,
+          "paid_by": "Pranav",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-05",
+          "created_at": "2026-10-05T13:00:00+00:00"
+        },
+        {
+          "id": "exp_4_02",
+          "description": "Dal Baati Churma Royal Thali",
+          "amount": 3125.0,
+          "paid_by": "Mira",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-05",
+          "created_at": "2026-10-05T14:00:00+00:00"
+        },
+        {
+          "id": "exp_4_03",
+          "description": "Johari Bazaar Lassi & Kachori",
+          "amount": 800.0,
+          "paid_by": "Kavya",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T18:00:00+00:00"
+        },
+        {
+          "id": "exp_4_04",
+          "description": "Rooftop Dinner Overlooking Nahargarh",
+          "amount": 2425.0,
+          "paid_by": "Harsh",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-05",
+          "created_at": "2026-10-05T10:00:00+00:00"
+        },
+        {
+          "id": "exp_4_05",
+          "description": "Full-Day AC Cab Sightseeing",
+          "amount": 3650.0,
+          "paid_by": "Zoya",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T20:00:00+00:00"
+        },
+        {
+          "id": "exp_4_06",
+          "description": "Auto-Rickshaw Old City Hopping",
+          "amount": 400.0,
+          "paid_by": "Harsh",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T12:00:00+00:00"
+        },
+        {
+          "id": "exp_4_07",
+          "description": "Amer Fort & Sheesh Mahal Tickets",
+          "amount": 1125.0,
+          "paid_by": "Mira",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T22:00:00+00:00"
+        },
+        {
+          "id": "exp_4_08",
+          "description": "Light & Sound Show at Amer",
+          "amount": 1625.0,
+          "paid_by": "Pranav",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-03",
+          "created_at": "2026-10-03T17:00:00+00:00"
+        },
+        {
+          "id": "exp_4_09",
+          "description": "Block Printing Workshop",
+          "amount": 3300.0,
+          "paid_by": "Harsh",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Zoya",
+            "Pranav"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T14:00:00+00:00"
+        },
+        {
+          "id": "exp_4_10",
+          "description": "Bapu Bazaar Mojari & Textiles",
+          "amount": 3000.0,
+          "paid_by": "Pranav",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-05",
+          "created_at": "2026-10-05T16:00:00+00:00"
+        },
+        {
+          "id": "exp_4_11",
+          "description": "Blue Pottery Decor Pieces",
+          "amount": 1450.0,
+          "paid_by": "Mira",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T10:00:00+00:00"
+        },
+        {
+          "id": "exp_4_12",
+          "description": "Audio Guides & Locker Fees",
+          "amount": 450.0,
+          "paid_by": "Pranav",
+          "category": "Other",
+          "split_type": "equal_selected",
+          "participants": [
+            "Kavya",
+            "Zoya",
+            "Pranav"
+          ],
+          "date": "2026-10-02",
+          "created_at": "2026-10-02T22:00:00+00:00"
+        },
+        {
+          "id": "exp_4_13",
+          "description": "Full-Day AC Cab Sightseeing (#2)",
+          "amount": 2775.0,
+          "paid_by": "Harsh",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T08:00:00+00:00"
+        },
+        {
+          "id": "exp_4_14",
+          "description": "Rooftop Dinner Overlooking Nahargarh (#2)",
+          "amount": 3925.0,
+          "paid_by": "Harsh",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Harsh",
+            "Zoya",
+            "Pranav"
+          ],
+          "date": "2026-10-03",
+          "created_at": "2026-10-03T22:00:00+00:00"
+        },
+        {
+          "id": "exp_4_15",
+          "description": "Blue Pottery Decor Pieces (#2)",
+          "amount": 1575.0,
+          "paid_by": "Zoya",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-02",
+          "created_at": "2026-10-02T15:00:00+00:00"
+        },
+        {
+          "id": "exp_4_16",
+          "description": "Amer Fort & Sheesh Mahal Tickets (#2)",
+          "amount": 1500.0,
+          "paid_by": "Zoya",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T10:00:00+00:00"
+        },
+        {
+          "id": "exp_4_17",
+          "description": "Full-Day AC Cab Sightseeing (#2)",
+          "amount": 3075.0,
+          "paid_by": "Pranav",
+          "category": "Transport",
+          "split_type": "equal_selected",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Pranav"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T11:00:00+00:00"
+        },
+        {
+          "id": "exp_4_18",
+          "description": "Rooftop Dinner Overlooking Nahargarh (#2)",
+          "amount": 3125.0,
+          "paid_by": "Kavya",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-05",
+          "created_at": "2026-10-05T17:00:00+00:00"
+        },
+        {
+          "id": "exp_4_19",
+          "description": "Light & Sound Show at Amer (#2)",
+          "amount": 2200.0,
+          "paid_by": "Kavya",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Mira"
+          ],
+          "date": "2026-10-02",
+          "created_at": "2026-10-02T12:00:00+00:00"
+        },
+        {
+          "id": "exp_4_20",
+          "description": "Blue Pottery Decor Pieces (#2)",
+          "amount": 1825.0,
+          "paid_by": "Harsh",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-03",
+          "created_at": "2026-10-03T10:00:00+00:00"
+        },
+        {
+          "id": "exp_4_21",
+          "description": "Audio Guides & Locker Fees (#2)",
+          "amount": 400.0,
+          "paid_by": "Harsh",
+          "category": "Other",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T13:00:00+00:00"
+        },
+        {
+          "id": "exp_4_22",
+          "description": "Block Printing Workshop (#2)",
+          "amount": 3225.0,
+          "paid_by": "Zoya",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T08:00:00+00:00"
+        },
+        {
+          "id": "exp_4_23",
+          "description": "Amer Fort & Sheesh Mahal Tickets (#2)",
+          "amount": 1400.0,
+          "paid_by": "Zoya",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T22:00:00+00:00"
+        },
+        {
+          "id": "exp_4_24",
+          "description": "Bapu Bazaar Mojari & Textiles (#2)",
+          "amount": 1850.0,
+          "paid_by": "Mira",
+          "category": "Shopping",
+          "split_type": "equal_selected",
+          "participants": [
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-05",
+          "created_at": "2026-10-05T21:00:00+00:00"
+        },
+        {
+          "id": "exp_4_25",
+          "description": "Block Printing Workshop (#3)",
+          "amount": 3400.0,
+          "paid_by": "Mira",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T19:00:00+00:00"
+        },
+        {
+          "id": "exp_4_26",
+          "description": "Dal Baati Churma Royal Thali (#3)",
+          "amount": 2000.0,
+          "paid_by": "Mira",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-03",
+          "created_at": "2026-10-03T19:00:00+00:00"
+        },
+        {
+          "id": "exp_4_27",
+          "description": "Dal Baati Churma Royal Thali (#3)",
+          "amount": 2400.0,
+          "paid_by": "Kavya",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Kavya",
+            "Zoya",
+            "Pranav"
+          ],
+          "date": "2026-10-03",
+          "created_at": "2026-10-03T21:00:00+00:00"
+        },
+        {
+          "id": "exp_4_28",
+          "description": "Bapu Bazaar Mojari & Textiles (#3)",
+          "amount": 3400.0,
+          "paid_by": "Kavya",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Kavya",
+            "Harsh",
+            "Zoya",
+            "Pranav",
+            "Mira"
+          ],
+          "date": "2026-10-04",
+          "created_at": "2026-10-04T14:00:00+00:00"
+        }
+      ],
+      "settlement_payments": [],
+      "created_at": "2026-09-29T00:00:00+00:00"
+    },
+    {
+      "id": "trip_manali_2026",
+      "name": "Manali & Kasol Winter Trail",
+      "destination": "Old Manali, Solang & Kasol",
+      "start_date": "2026-11-12",
+      "end_date": "2026-11-17",
+      "status": "Settled",
+      "members": [
+        "Rhea",
+        "Samar",
+        "Esha",
+        "Yash",
+        "Varun",
+        "Tanya"
+      ],
+      "expenses": [
+        {
+          "id": "exp_5_01",
+          "description": "Pinewood Chalet Old Manali",
+          "amount": 8625.0,
+          "paid_by": "Varun",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-17",
+          "created_at": "2026-11-17T12:00:00+00:00"
+        },
+        {
+          "id": "exp_5_02",
+          "description": "Parvati Valley Riverside Cottages",
+          "amount": 4800.0,
+          "paid_by": "Tanya",
+          "category": "Accommodation",
+          "split_type": "equal_selected",
+          "participants": [
+            "Esha",
+            "Tanya"
+          ],
+          "date": "2026-11-13",
+          "created_at": "2026-11-13T11:00:00+00:00"
+        },
+        {
+          "id": "exp_5_03",
+          "description": "Riverside Cafe Woodfired Pizza",
+          "amount": 2200.0,
+          "paid_by": "Rhea",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-14",
+          "created_at": "2026-11-14T17:00:00+00:00"
+        },
+        {
+          "id": "exp_5_04",
+          "description": "Himachali Siddu & Trout Platter",
+          "amount": 2375.0,
+          "paid_by": "Samar",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Samar",
+            "Esha",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-15",
+          "created_at": "2026-11-15T10:00:00+00:00"
+        },
+        {
+          "id": "exp_5_05",
+          "description": "Hot Chocolate & Bakery Breakfast",
+          "amount": 1125.0,
+          "paid_by": "Esha",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-15",
+          "created_at": "2026-11-15T22:00:00+00:00"
+        },
+        {
+          "id": "exp_5_06",
+          "description": "Volvo Overnight Sleeper Tickets",
+          "amount": 5425.0,
+          "paid_by": "Yash",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-17",
+          "created_at": "2026-11-17T17:00:00+00:00"
+        },
+        {
+          "id": "exp_5_07",
+          "description": "Local Tempo Traveller Solang-Atal",
+          "amount": 4625.0,
+          "paid_by": "Samar",
+          "category": "Transport",
+          "split_type": "equal_selected",
+          "participants": [
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-17",
+          "created_at": "2026-11-17T20:00:00+00:00"
+        },
+        {
+          "id": "exp_5_08",
+          "description": "Solang Paragliding & Snow Tube",
+          "amount": 8350.0,
+          "paid_by": "Rhea",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-12",
+          "created_at": "2026-11-12T22:00:00+00:00"
+        },
+        {
+          "id": "exp_5_09",
+          "description": "Kheerganga Trek Guide & Gears",
+          "amount": 4350.0,
+          "paid_by": "Tanya",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-16",
+          "created_at": "2026-11-16T19:00:00+00:00"
+        },
+        {
+          "id": "exp_5_10",
+          "description": "Hot Springs & Cafe Music Night",
+          "amount": 1175.0,
+          "paid_by": "Esha",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-14",
+          "created_at": "2026-11-14T16:00:00+00:00"
+        },
+        {
+          "id": "exp_5_11",
+          "description": "Kullu Woollen Shawls & Caps",
+          "amount": 2025.0,
+          "paid_by": "Yash",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-15",
+          "created_at": "2026-11-15T22:00:00+00:00"
+        },
+        {
+          "id": "exp_5_12",
+          "description": "Trekking Pole & Boot Rentals",
+          "amount": 1375.0,
+          "paid_by": "Esha",
+          "category": "Other",
+          "split_type": "equal_selected",
+          "participants": [
+            "Esha",
+            "Tanya"
+          ],
+          "date": "2026-11-13",
+          "created_at": "2026-11-13T09:00:00+00:00"
+        },
+        {
+          "id": "exp_5_13",
+          "description": "Kheerganga Trek Guide & Gears (#2)",
+          "amount": 4300.0,
+          "paid_by": "Yash",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-17",
+          "created_at": "2026-11-17T15:00:00+00:00"
+        },
+        {
+          "id": "exp_5_14",
+          "description": "Pinewood Chalet Old Manali (#2)",
+          "amount": 10050.0,
+          "paid_by": "Esha",
+          "category": "Accommodation",
+          "split_type": "equal_selected",
+          "participants": [
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-15",
+          "created_at": "2026-11-15T11:00:00+00:00"
+        },
+        {
+          "id": "exp_5_15",
+          "description": "Parvati Valley Riverside Cottages (#2)",
+          "amount": 7925.0,
+          "paid_by": "Samar",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-16",
+          "created_at": "2026-11-16T08:00:00+00:00"
+        },
+        {
+          "id": "exp_5_16",
+          "description": "Trekking Pole & Boot Rentals (#2)",
+          "amount": 1625.0,
+          "paid_by": "Tanya",
+          "category": "Other",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-17",
+          "created_at": "2026-11-17T10:00:00+00:00"
+        },
+        {
+          "id": "exp_5_17",
+          "description": "Pinewood Chalet Old Manali (#2)",
+          "amount": 9100.0,
+          "paid_by": "Samar",
+          "category": "Accommodation",
+          "split_type": "equal_selected",
+          "participants": [
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-17",
+          "created_at": "2026-11-17T15:00:00+00:00"
+        },
+        {
+          "id": "exp_5_18",
+          "description": "Parvati Valley Riverside Cottages (#2)",
+          "amount": 5825.0,
+          "paid_by": "Varun",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-16",
+          "created_at": "2026-11-16T09:00:00+00:00"
+        },
+        {
+          "id": "exp_5_19",
+          "description": "Riverside Cafe Woodfired Pizza (#2)",
+          "amount": 2450.0,
+          "paid_by": "Tanya",
+          "category": "Food",
+          "split_type": "equal_selected",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-17",
+          "created_at": "2026-11-17T10:00:00+00:00"
+        },
+        {
+          "id": "exp_5_20",
+          "description": "Hot Chocolate & Bakery Breakfast (#2)",
+          "amount": 1600.0,
+          "paid_by": "Varun",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-15",
+          "created_at": "2026-11-15T21:00:00+00:00"
+        },
+        {
+          "id": "exp_5_21",
+          "description": "Pinewood Chalet Old Manali (#2)",
+          "amount": 8525.0,
+          "paid_by": "Samar",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-14",
+          "created_at": "2026-11-14T18:00:00+00:00"
+        },
+        {
+          "id": "exp_5_22",
+          "description": "Parvati Valley Riverside Cottages (#2)",
+          "amount": 7625.0,
+          "paid_by": "Samar",
+          "category": "Accommodation",
+          "split_type": "equal_selected",
+          "participants": [
+            "Samar",
+            "Esha",
+            "Yash",
+            "Tanya"
+          ],
+          "date": "2026-11-16",
+          "created_at": "2026-11-16T18:00:00+00:00"
+        },
+        {
+          "id": "exp_5_23",
+          "description": "Solang Paragliding & Snow Tube (#2)",
+          "amount": 7550.0,
+          "paid_by": "Yash",
+          "category": "Activities",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-16",
+          "created_at": "2026-11-16T21:00:00+00:00"
+        },
+        {
+          "id": "exp_5_24",
+          "description": "Kheerganga Trek Guide & Gears (#2)",
+          "amount": 3475.0,
+          "paid_by": "Esha",
+          "category": "Activities",
+          "split_type": "equal_selected",
+          "participants": [
+            "Samar",
+            "Esha",
+            "Yash",
+            "Tanya"
+          ],
+          "date": "2026-11-14",
+          "created_at": "2026-11-14T19:00:00+00:00"
+        },
+        {
+          "id": "exp_5_25",
+          "description": "Hot Chocolate & Bakery Breakfast (#3)",
+          "amount": 1000.0,
+          "paid_by": "Varun",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-13",
+          "created_at": "2026-11-13T09:00:00+00:00"
+        },
+        {
+          "id": "exp_5_26",
+          "description": "Hot Chocolate & Bakery Breakfast (#3)",
+          "amount": 900.0,
+          "paid_by": "Rhea",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-12",
+          "created_at": "2026-11-12T08:00:00+00:00"
+        },
+        {
+          "id": "exp_5_27",
+          "description": "Volvo Overnight Sleeper Tickets (#3)",
+          "amount": 7225.0,
+          "paid_by": "Yash",
+          "category": "Transport",
+          "split_type": "equal_selected",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-14",
+          "created_at": "2026-11-14T08:00:00+00:00"
+        },
+        {
+          "id": "exp_5_28",
+          "description": "Local Tempo Traveller Solang-Atal (#3)",
+          "amount": 3275.0,
+          "paid_by": "Samar",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-16",
+          "created_at": "2026-11-16T14:00:00+00:00"
+        },
+        {
+          "id": "exp_5_29",
+          "description": "Pinewood Chalet Old Manali (#3)",
+          "amount": 9925.0,
+          "paid_by": "Varun",
+          "category": "Accommodation",
+          "split_type": "equal_selected",
+          "participants": [
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-13",
+          "created_at": "2026-11-13T14:00:00+00:00"
+        },
+        {
+          "id": "exp_5_30",
+          "description": "Volvo Overnight Sleeper Tickets (#3)",
+          "amount": 6150.0,
+          "paid_by": "Rhea",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-14",
+          "created_at": "2026-11-14T22:00:00+00:00"
+        },
+        {
+          "id": "exp_5_31",
+          "description": "Kullu Woollen Shawls & Caps (#3)",
+          "amount": 3500.0,
+          "paid_by": "Samar",
+          "category": "Shopping",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-13",
+          "created_at": "2026-11-13T11:00:00+00:00"
+        },
+        {
+          "id": "exp_5_32",
+          "description": "Parvati Valley Riverside Cottages (#3)",
+          "amount": 7625.0,
+          "paid_by": "Yash",
+          "category": "Accommodation",
+          "split_type": "equal_selected",
+          "participants": [
+            "Esha",
+            "Yash",
+            "Varun"
+          ],
+          "date": "2026-11-17",
+          "created_at": "2026-11-17T20:00:00+00:00"
+        },
+        {
+          "id": "exp_5_33",
+          "description": "Local Tempo Traveller Solang-Atal (#3)",
+          "amount": 3475.0,
+          "paid_by": "Rhea",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun",
+            "Tanya"
+          ],
+          "date": "2026-11-17",
+          "created_at": "2026-11-17T09:00:00+00:00"
+        },
+        {
+          "id": "exp_5_34",
+          "description": "Kullu Woollen Shawls & Caps (#3)",
+          "amount": 2225.0,
+          "paid_by": "Samar",
+          "category": "Shopping",
+          "split_type": "equal_selected",
+          "participants": [
+            "Rhea",
+            "Samar",
+            "Esha",
+            "Yash",
+            "Varun"
+          ],
+          "date": "2026-11-12",
+          "created_at": "2026-11-12T13:00:00+00:00"
+        }
+      ],
+      "settlement_payments": [
+        {
+          "id": "pay_5_01",
+          "settlement_id": "stl_5f100da50ccf",
+          "from_member": "Varun",
+          "to_member": "Rhea",
+          "amount": 3478.67,
+          "paid_at": "2026-11-18T00:00:00+00:00",
+          "status": "paid"
+        },
+        {
+          "id": "pay_5_02",
+          "settlement_id": "stl_0468f5893324",
+          "from_member": "Esha",
+          "to_member": "Rhea",
+          "amount": 250.42,
+          "paid_at": "2026-11-18T01:00:00+00:00",
+          "status": "paid"
+        },
+        {
+          "id": "pay_5_03",
+          "settlement_id": "stl_73b688fa104b",
+          "from_member": "Esha",
+          "to_member": "Yash",
+          "amount": 7425.0,
+          "paid_at": "2026-11-18T02:00:00+00:00",
+          "status": "paid"
+        },
+        {
+          "id": "pay_5_04",
+          "settlement_id": "stl_3c5f1d1fd39d",
+          "from_member": "Esha",
+          "to_member": "Samar",
+          "amount": 5445.83,
+          "paid_at": "2026-11-18T03:00:00+00:00",
+          "status": "paid"
+        },
+        {
+          "id": "pay_5_05",
+          "settlement_id": "stl_d6576a334004",
+          "from_member": "Tanya",
+          "to_member": "Samar",
+          "amount": 20104.51,
+          "paid_at": "2026-11-18T04:00:00+00:00",
+          "status": "paid"
+        }
+      ],
+      "created_at": "2026-11-09T00:00:00+00:00"
+    },
+    {
+      "id": "trip_317a1553",
+      "name": "brajriders",
+      "destination": "mathura",
+      "start_date": "2026-11-25",
+      "end_date": "2026-11-30",
+      "status": "Active",
+      "members": [
+        "priya",
+        "kamiini"
+      ],
+      "expenses": [
+        {
+          "id": "exp_984cf744",
+          "description": "hotel",
+          "amount": 2000.0,
+          "paid_by": "priya",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "priya",
+            "kamiini"
+          ],
+          "date": "2026-11-25",
+          "created_at": "2026-11-25T10:26:37.531021+00:00"
+        }
+      ],
+      "settlement_payments": [],
+      "created_at": "2026-11-25T10:25:17.050057+00:00"
+    },
+    {
+      "id": "trip_d9e52225",
+      "name": "Judge Live Check",
+      "destination": "Udaipur",
+      "start_date": "2026-11-25",
+      "end_date": "2026-11-28",
+      "status": "Settled",
+      "members": [
+        "Aarav",
+        "Riya",
+        "Kabir",
+        "Meera"
+      ],
+      "expenses": [
+        {
+          "id": "exp_0c21af2d",
+          "description": "Hotel",
+          "amount": 4000.0,
+          "paid_by": "Aarav",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "Aarav",
+            "Riya",
+            "Kabir",
+            "Meera"
+          ],
+          "date": "2026-11-25",
+          "created_at": "2026-11-25T10:36:30.623380+00:00"
+        },
+        {
+          "id": "exp_f8f14f95",
+          "description": "Fuel",
+          "amount": 2000.0,
+          "paid_by": "Riya",
+          "category": "Transport",
+          "split_type": "equal_all",
+          "participants": [
+            "Aarav",
+            "Riya",
+            "Kabir",
+            "Meera"
+          ],
+          "date": "2026-11-25",
+          "created_at": "2026-11-25T10:36:30.626980+00:00"
+        },
+        {
+          "id": "exp_51d3d258",
+          "description": "Dinner",
+          "amount": 1000.0,
+          "paid_by": "Kabir",
+          "category": "Food",
+          "split_type": "equal_all",
+          "participants": [
+            "Aarav",
+            "Riya",
+            "Kabir",
+            "Meera"
+          ],
+          "date": "2026-11-25",
+          "created_at": "2026-11-25T10:36:30.630631+00:00"
+        }
+      ],
+      "settlement_payments": [
+        {
+          "id": "pay_9174daa0",
+          "settlement_id": "stl_45ca25462b8e",
+          "from_member": "Kabir",
+          "to_member": "Riya",
+          "amount": 250.0,
+          "paid_at": "2026-11-25T10:36:30.640558+00:00",
+          "status": "paid"
+        },
+        {
+          "id": "pay_10f34bc7",
+          "settlement_id": "stl_14d5fa7fa61c",
+          "from_member": "Kabir",
+          "to_member": "Aarav",
+          "amount": 500.0,
+          "paid_at": "2026-11-25T10:36:30.644233+00:00",
+          "status": "paid"
+        },
+        {
+          "id": "pay_0cff8804",
+          "settlement_id": "stl_640fe26f8ca0",
+          "from_member": "Meera",
+          "to_member": "Aarav",
+          "amount": 1750.0,
+          "paid_at": "2026-11-25T10:36:30.647840+00:00",
+          "status": "paid"
+        }
+      ],
+      "created_at": "2026-11-25T10:36:30.619504+00:00"
+    }
+  ]
+}
