@@ -2520,6 +2520,20 @@
           ],
           "date": "2026-11-25",
           "created_at": "2026-11-25T10:26:37.531021+00:00"
+        },
+        {
+          "id": "exp_a88aa333",
+          "description": "hotel",
+          "amount": 1000.0,
+          "paid_by": "priya",
+          "category": "Accommodation",
+          "split_type": "equal_all",
+          "participants": [
+            "priya",
+            "kamiini"
+          ],
+          "date": "2026-11-25",
+          "created_at": "2026-11-25T11:59:52.853432+00:00"
         }
       ],
       "settlement_payments": [],
@@ -2618,6 +2632,22 @@
         }
       ],
       "created_at": "2026-11-25T10:36:30.619504+00:00"
+    },
+    {
+      "id": "trip_5c64bac8",
+      "name": "udaipur",
+      "destination": "jaipur",
+      "start_date": "2026-11-25",
+      "end_date": "2026-11-30",
+      "status": "Active",
+      "members": [
+        "raghav",
+        "priya",
+        "udit"
+      ],
+      "expenses": [],
+      "settlement_payments": [],
+      "created_at": "2026-11-25T12:20:10.144215+00:00"
     }
   ]
 }
